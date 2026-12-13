@@ -1,5 +1,9 @@
 import type { MetadataRoute } from "next";
 import { getAllProcedures } from "@/content/services";
+import { getPublishedPosts } from "@/content/blog";
+
+// Blog posts publish on a schedule, so rebuild the sitemap hourly.
+export const revalidate = 3600;
 
 const BASE_URL = "https://jiyacosmetic.com";
 
@@ -53,5 +57,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ]);
 
-  return [...staticEntries, ...procedureEntries];
+  // English-only blog: index + published posts.
+  const blogEntries: MetadataRoute.Sitemap = [
+    { url: `${BASE_URL}/blog`, lastModified: now, changeFrequency: "daily" as const, priority: 0.7 },
+    ...getPublishedPosts().map((p) => ({
+      url: `${BASE_URL}/blog/${p.slug}`,
+      lastModified: new Date(`${p.date}T06:00:00-05:00`),
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
+    })),
+  ];
+
+  return [...staticEntries, ...procedureEntries, ...blogEntries];
 }

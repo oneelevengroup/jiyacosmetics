@@ -18,7 +18,9 @@ export default function Header({ locale = "en" }: { locale?: Locale }) {
   // Language toggle targets: same page in the other language.
   const basePath = pathname.startsWith("/es") ? pathname.slice(3) || "/" : pathname;
   const enHref = basePath;
-  const esHref = basePath === "/" ? "/es" : `/es${basePath}`;
+  // The blog is English-only, so its Spanish toggle goes to the Spanish home page.
+  const esHref =
+    basePath === "/" || basePath.startsWith("/blog") ? "/es" : `/es${basePath}`;
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
 
