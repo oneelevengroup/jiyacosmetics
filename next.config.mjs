@@ -17,11 +17,22 @@ const nextConfig = {
         destination: "/blepharoplasty-special",
         permanent: true,
       },
-      // Old jiyacosmetic.com blepharoplasty service URL -> new upper-bleph page.
+      // Old jiyacosmetic.com blepharoplasty service URL -> new consult page.
       {
         source: "/services/blepharoplasty-raleigh",
-        destination: "/services/upper-blepharoplasty",
-        permanent: true,
+        destination: "/blepharoplasty",
+        statusCode: 301,
+      },
+      // The two bleph service pages are folded into the /blepharoplasty consult page.
+      {
+        source: "/services/upper-blepharoplasty",
+        destination: "/blepharoplasty",
+        statusCode: 301,
+      },
+      {
+        source: "/services/lower-blepharoplasty",
+        destination: "/blepharoplasty",
+        statusCode: 301,
       },
     ];
   },

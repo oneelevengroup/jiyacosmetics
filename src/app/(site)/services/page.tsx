@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import ConsultCTA from "@/components/home/ConsultCTA";
-import { serviceCategories } from "@/content/site";
+import { serviceCategories, getVisibleCategories } from "@/content/site";
 import { brandLine } from "@/content/services";
 
 export const metadata: Metadata = {
@@ -34,8 +34,8 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* Category sections */}
-      {serviceCategories.map((cat, ci) => (
+      {/* Category sections (hidden procedures + empty categories filtered out) */}
+      {getVisibleCategories(serviceCategories).map((cat, ci) => (
         <section
           key={cat.id}
           id={cat.id}

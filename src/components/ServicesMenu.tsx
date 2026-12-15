@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { getSite, getUI, localePath, type Locale } from "@/content/i18n";
+import { getVisibleCategories } from "@/content/site";
 
 /**
  * Desktop hover dropdown for "Services": a left column of the four categories;
@@ -11,7 +12,7 @@ import { getSite, getUI, localePath, type Locale } from "@/content/i18n";
  * directly to any procedure page. The trigger still links to the /services hub.
  */
 export default function ServicesMenu({ locale = "en" }: { locale?: Locale }) {
-  const { serviceCategories } = getSite(locale);
+  const serviceCategories = getVisibleCategories(getSite(locale).serviceCategories);
   const ui = getUI(locale);
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(serviceCategories[0]?.id ?? "");

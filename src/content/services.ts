@@ -460,7 +460,11 @@ export type ResolvedProcedure = {
   categoryId: string;
   categoryTitle: string;
   content: ProcedureContent;
+  hidden: boolean;
 };
+
+/** Lightweight related-procedure link. */
+export type RelatedLink = { slug: string; name: string; href?: string };
 
 /** Flattened list of every procedure with its category + content.
  *  Entries with an `href` override (e.g. Ziplyft) are excluded — they link to a
@@ -474,6 +478,7 @@ export function getAllProcedures(): ResolvedProcedure[] {
       name: p.name,
       categoryId: cat.id,
       categoryTitle: cat.title,
+      hidden: !!p.hidden,
       content:
         procedureContent[p.slug] ?? {
           summary: `${p.name} at JIYA, surgical artistry and regenerative care from Dr. Sumeet Jindal in Raleigh, NC.`,
@@ -494,10 +499,18 @@ export function getProcedure(slug: string): ResolvedProcedure | undefined {
   return getAllProcedures().find((p) => p.slug === slug);
 }
 
-export function relatedProcedures(slug: string, categoryId: string): ResolvedProcedure[] {
-  return getAllProcedures()
-    .filter((p) => p.categoryId === categoryId && p.slug !== slug)
-    .slice(0, 4);
+/**
+ * Related links within a category for the detail pages. Includes internal-href
+ * entries (e.g. the folded Blepharoplasty link -> /blepharoplasty) and excludes
+ * hidden procedures and external (NCO) links.
+ */
+export function relatedProcedures(slug: string, categoryId: string): RelatedLink[] {
+  const cat = serviceCategories.find((c) => c.id === categoryId);
+  if (!cat) return [];
+  return cat.procedures
+    .filter((p) => p.slug !== slug && !p.hidden && !p.href?.startsWith("http"))
+    .slice(0, 4)
+    .map((p) => ({ slug: p.slug, name: p.name, href: p.href }));
 }
 
 /** Safe, generic FAQs used when a procedure has no custom set. */

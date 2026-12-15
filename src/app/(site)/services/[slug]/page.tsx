@@ -30,7 +30,12 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const proc = getProcedure(params.slug);
   if (!proc) return {};
-  return { title: proc.name, description: proc.content.summary };
+  return {
+    title: proc.name,
+    description: proc.content.summary,
+    // Hidden (retired) pages still resolve but must not be indexed.
+    ...(proc.hidden ? { robots: { index: false, follow: false } } : {}),
+  };
 }
 
 export default function ProcedurePage({ params }: { params: { slug: string } }) {
@@ -229,7 +234,7 @@ export default function ProcedurePage({ params }: { params: { slug: string } }) 
               {related.map((r, i) => (
                 <Reveal as="div" key={r.slug} delay={i * 0.06}>
                   <Link
-                    href={`/services/${r.slug}`}
+                    href={r.href ?? `/services/${r.slug}`}
                     className="group flex h-full flex-col justify-between gap-8 bg-noir p-7 transition-colors duration-500 hover:bg-noir-2"
                   >
                     <span className="font-display text-xl text-gold/70">0{i + 1}</span>
