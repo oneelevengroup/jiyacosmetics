@@ -88,7 +88,7 @@ export default function BlepharoplastyConsult() {
           </Reveal>
 
           <Reveal delay={0.12}>
-            <div className="relative mx-auto mt-10 aspect-video w-full max-w-3xl overflow-hidden border border-cream/15">
+            <div className="relative mx-auto mt-10 aspect-[9/16] w-full max-w-sm overflow-hidden border border-cream/15">
               <iframe
                 src="https://www.youtube-nocookie.com/embed/QIWQfesDvqU"
                 title="Dr. Sumeet Jindal, MD, explains what to expect before upper and lower blepharoplasty."
