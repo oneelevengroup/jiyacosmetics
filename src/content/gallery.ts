@@ -15,7 +15,6 @@ export type GalleryCategory = {
 export const galleryCategories: GalleryCategory[] = [
   { id: "all", label: "All" },
   { id: "eyelid", label: "Eye" },
-  { id: "face", label: "Face" },
   { id: "nonsurgical", label: "Non-Surgical" },
   { id: "hair", label: "Hair" },
 ];
@@ -79,12 +78,4 @@ export const galleryItems: GalleryItem[] = [
   { id: "e40", category: "eyelid", procedure: "Lower Blepharoplasty", image: `${G}/ba-eye-40.jpg`, placeholder: false },
   // Hair
   { id: "h1", category: "hair", procedure: "Hair Restoration", image: `${G}/ba-hair-01.jpg`, placeholder: false },
-  // Face / neck — existing cases (kept pending review of retired face services)
-  { id: "f1", category: "face", procedure: "Deep Plane Face & Neck Lift", image: `${G}/ba-deepplane-facelift.jpg`, placeholder: false },
-  { id: "f2", category: "face", procedure: "Face & Neck Lift", image: `${G}/ba-face-neck-profile.jpg`, placeholder: false },
-  { id: "f3", category: "face", procedure: "Facelift", image: `${G}/IMG_1549.JPG`, placeholder: false },
-  { id: "f4", category: "face", procedure: "Face & Neck Lift", image: `${G}/IMG_1828.JPG`, placeholder: false },
-  { id: "f5", category: "face", procedure: "Neck Lift", image: `${G}/IMG_1362.JPG`, placeholder: false },
-  { id: "f6", category: "face", procedure: "Neck Lift", image: `${G}/IMG_4668.JPG`, placeholder: false },
-  { id: "f7", category: "face", procedure: "Lip Lift", image: `${G}/IMG_2972.JPG`, placeholder: false },
 ];
