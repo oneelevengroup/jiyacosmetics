@@ -12,8 +12,38 @@ import ConsultCTA from "@/components/home/ConsultCTA";
  *  - email corrected to info@jiyacosmetic.com (arrived mangled from the client)
  */
 export default function BlepharoplastyConsult() {
+  // SEO structured data (matches the blog's JSON-LD approach).
+  const videoLd = {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    name: "Dr. Sumeet Jindal, MD, explains what to expect before upper and lower blepharoplasty.",
+    description:
+      "Dr. Sumeet Jindal, MD, a board-certified ophthalmologist and eyelid surgeon, answers the questions patients ask most before upper and lower blepharoplasty (eyelid surgery).",
+    thumbnailUrl: ["https://i.ytimg.com/vi/QIWQfesDvqU/hqdefault.jpg"],
+    uploadDate: "2026-12-13", // FLAG: set the video's real upload date when known
+    embedUrl: "https://www.youtube-nocookie.com/embed/QIWQfesDvqU",
+    contentUrl: "https://youtu.be/QIWQfesDvqU",
+  };
+  const faqLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: FAQ.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
+
   return (
     <article lang="en">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(videoLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }}
+      />
       {/* Hero: H1 + subheading + top Book button (above the video, as requested) */}
       <section className="bg-noir pt-32 lg:pt-40">
         <div className="container-site max-w-4xl pb-10">
@@ -58,7 +88,7 @@ export default function BlepharoplastyConsult() {
           </Reveal>
 
           <Reveal delay={0.12}>
-            <div className="relative mx-auto mt-10 aspect-video w-full max-w-3xl overflow-hidden border border-cream/15">
+            <div className="relative mx-auto mt-10 aspect-[9/16] w-full max-w-[340px] overflow-hidden border border-cream/15">
               <iframe
                 src="https://www.youtube-nocookie.com/embed/QIWQfesDvqU"
                 title="Dr. Sumeet Jindal, MD, explains what to expect before upper and lower blepharoplasty."
