@@ -3,7 +3,14 @@ import BookButton from "@/components/BookButton";
 import AskButton from "@/components/AskButton";
 import { getSite, getUI, type Locale } from "@/content/i18n";
 
-export default function ConsultCTA({ locale = "en" }: { locale?: Locale }) {
+export default function ConsultCTA({
+  locale = "en",
+  subtitle,
+}: {
+  locale?: Locale;
+  /** Override the default subtitle (e.g. the pricing page must not name a surgeon). */
+  subtitle?: string;
+}) {
   const { business } = getSite(locale);
   const ui = getUI(locale);
   return (
@@ -19,7 +26,7 @@ export default function ConsultCTA({ locale = "en" }: { locale?: Locale }) {
         </Reveal>
         <Reveal delay={0.16}>
           <p className="mx-auto mt-7 max-w-lg font-sans text-sm font-light uppercase leading-relaxed tracking-[0.14em] text-cream/70">
-            {ui.consultSubtitle}
+            {subtitle ?? ui.consultSubtitle}
           </p>
         </Reveal>
         <Reveal delay={0.24}>

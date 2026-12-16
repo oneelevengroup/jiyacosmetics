@@ -1,10 +1,13 @@
 import type { MetadataRoute } from "next";
 import { getAllProcedures } from "@/content/services";
+import { getVisibleCategories } from "@/content/site";
+import { getSite } from "@/content/i18n";
 import { getPublishedPosts } from "@/content/blog";
 
 // Blog posts publish on a schedule, so rebuild the sitemap hourly.
 export const revalidate = 3600;
 
+// NOTE (pre-existing): sitemap emits apex URLs while www is canonical. Left as-is.
 const BASE_URL = "https://jiyacosmetic.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -17,7 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/gallery",
     "/contact",
     "/privacy",
-    "/blepharoplasty-special",
+    "/pricing",
     "/services/ziplyft",
   ];
 
@@ -28,34 +31,50 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: path === "" ? 1 : 0.7,
     },
-    // Spanish counterpart (skip English-only ad landing pages).
-    ...(path === "/blepharoplasty-special"
-      ? []
-      : [
-          {
-            url: `${BASE_URL}/es${path}`,
-            lastModified: now,
-            changeFrequency: "monthly" as const,
-            priority: path === "" ? 0.9 : 0.6,
-          },
-        ]),
+    // Spanish counterpart.
+    {
+      url: `${BASE_URL}/es${path}`,
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: path === "" ? 0.9 : 0.6,
+    },
   ]);
 
-  // Individual procedure detail pages, EN + ES (excludes external/href links).
-  const procedureEntries: MetadataRoute.Sitemap = getAllProcedures().flatMap((p) => [
+  // Blepharoplasty consult page: English only for now (ES copy not yet written).
+  const blepharoplastyEntry: MetadataRoute.Sitemap = [
     {
-      url: `${BASE_URL}/services/${p.slug}`,
+      url: `${BASE_URL}/blepharoplasty`,
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    },
+  ];
+
+  // Procedure detail pages. EN excludes hidden (and the folded bleph, which is an
+  // href link, not a detail page). ES is built from the ES taxonomy, so the ES
+  // bleph pages stay in the sitemap while hidden ES pages fall out.
+  const enSlugs = getAllProcedures()
+    .filter((p) => !p.hidden)
+    .map((p) => p.slug);
+  const esSlugs = getVisibleCategories(getSite("es").serviceCategories)
+    .flatMap((c) => c.procedures)
+    .filter((p) => !p.href)
+    .map((p) => p.slug);
+
+  const procedureEntries: MetadataRoute.Sitemap = [
+    ...enSlugs.map((slug) => ({
+      url: `${BASE_URL}/services/${slug}`,
       lastModified: now,
       changeFrequency: "monthly" as const,
       priority: 0.6,
-    },
-    {
-      url: `${BASE_URL}/es/services/${p.slug}`,
+    })),
+    ...esSlugs.map((slug) => ({
+      url: `${BASE_URL}/es/services/${slug}`,
       lastModified: now,
       changeFrequency: "monthly" as const,
       priority: 0.5,
-    },
-  ]);
+    })),
+  ];
 
   // English-only blog: index + published posts.
   const blogEntries: MetadataRoute.Sitemap = [
@@ -68,5 +87,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ];
 
-  return [...staticEntries, ...procedureEntries, ...blogEntries];
+  return [...staticEntries, ...blepharoplastyEntry, ...procedureEntries, ...blogEntries];
 }

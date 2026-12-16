@@ -4,7 +4,7 @@ import Reveal from "@/components/Reveal";
 import { getUI, localePath, type Locale } from "@/content/i18n";
 
 /** Three real before/after results (before on top, after on bottom) linking to the Gallery. */
-const teaser = ["/images/IMG_0698.JPG", "/images/IMG_1549.JPG", "/images/IMG_0582.JPG"];
+const teaser = ["/images/IMG_0698.JPG", "/images/gallery/ba-eye-13.jpg", "/images/IMG_0582.JPG"];
 
 export default function ResultsTeaser({ locale = "en" }: { locale?: Locale }) {
   const ui = getUI(locale);

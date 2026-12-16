@@ -5,7 +5,6 @@ import Reveal from "@/components/Reveal";
 import BookButton from "@/components/BookButton";
 import BeforeAfter from "@/components/BeforeAfter";
 import ConsultCTA from "@/components/home/ConsultCTA";
-import { getAllProcedures } from "@/content/services";
 import { getSite, getUI, localePath } from "@/content/i18n";
 
 const locale = "es" as const;
@@ -20,7 +19,12 @@ const BLEPH_RESULTS = [
 ];
 
 export function generateStaticParams() {
-  return getAllProcedures().map((p) => ({ slug: p.slug }));
+  // Build from the ES taxonomy (not the EN one): the ES bleph pages stay live
+  // even though EN folds them, and hidden ES pages still resolve.
+  return getSite(locale)
+    .serviceCategories.flatMap((c) => c.procedures)
+    .filter((p) => !p.href)
+    .map((p) => ({ slug: p.slug }));
 }
 
 /** Resolve a Spanish procedure (name + category) by slug from the ES taxonomy. */
@@ -30,9 +34,9 @@ function resolveEs(slug: string) {
     const p = cat.procedures.find((pr) => pr.slug === slug && !pr.href);
     if (p) {
       const related = cat.procedures
-        .filter((pr) => pr.slug !== slug && !pr.href)
+        .filter((pr) => pr.slug !== slug && !pr.href && !pr.hidden)
         .slice(0, 4);
-      return { name: p.name, categoryTitle: cat.title, related };
+      return { name: p.name, categoryTitle: cat.title, related, hidden: !!p.hidden };
     }
   }
   return null;
@@ -44,6 +48,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   return {
     title: p.name,
     description: `${p.name} en JIYA: arte quirúrgico y cuidado regenerativo del Dr. Sumeet Jindal en Raleigh, NC.`,
+    ...(p.hidden ? { robots: { index: false, follow: false } } : {}),
   };
 }
 

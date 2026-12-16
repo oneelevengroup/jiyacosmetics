@@ -17,7 +17,13 @@ export default function Header({ locale = "en" }: { locale?: Locale }) {
 
   // Language toggle targets: same page in the other language.
   const basePath = pathname.startsWith("/es") ? pathname.slice(3) || "/" : pathname;
-  const enHref = basePath;
+  // The EN bleph service pages are folded into /blepharoplasty, so the EN toggle
+  // on the (still-live) ES bleph pages points straight at the consult page.
+  const FOLDED_EN: Record<string, string> = {
+    "/services/upper-blepharoplasty": "/blepharoplasty",
+    "/services/lower-blepharoplasty": "/blepharoplasty",
+  };
+  const enHref = FOLDED_EN[basePath] ?? basePath;
   // The blog is English-only, so its Spanish toggle goes to the Spanish home page.
   const esHref =
     basePath === "/" || basePath.startsWith("/blog") ? "/es" : `/es${basePath}`;

@@ -3,6 +3,7 @@ import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import ConsultCTA from "@/components/home/ConsultCTA";
 import { getSite, getUI, localePath } from "@/content/i18n";
+import { getVisibleCategories } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Servicios",
@@ -15,6 +16,7 @@ const locale = "es" as const;
 export default function ServicesEs() {
   const { serviceCategories } = getSite(locale);
   const ui = getUI(locale);
+  const categories = getVisibleCategories(serviceCategories);
   return (
     <>
       <section className="bg-noir pt-32 lg:pt-40">
@@ -35,7 +37,7 @@ export default function ServicesEs() {
         </div>
       </section>
 
-      {serviceCategories.map((cat, ci) => (
+      {categories.map((cat, ci) => (
         <section
           key={cat.id}
           id={cat.id}

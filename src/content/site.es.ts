@@ -53,6 +53,7 @@ export const nav = [
   { label: "Nosotros", href: "/about" },
   { label: "Servicios", href: "/services" },
   { label: "Galería", href: "/gallery" },
+  { label: "Precios", href: "/pricing" },
   { label: "Contacto", href: "/contact" },
 ];
 
@@ -88,6 +89,7 @@ export const serviceCategories: ServiceCategory[] = [
         href: "https://www.ncophth.com/",
       },
       { name: "Tratamiento de Ojo Seco", slug: "dry-eye" },
+      { name: "Injerto de Grasa", slug: "fat-grafting" },
     ],
   },
   {
@@ -96,11 +98,10 @@ export const serviceCategories: ServiceCategory[] = [
     blurb:
       "Rejuvenecimiento facial natural y duradero, desde el lifting facial de plano profundo hasta el cuello, el labio y el injerto de grasa.",
     procedures: [
-      { name: "Lifting Facial de Plano Profundo", slug: "deep-plane-facelift" },
-      { name: "Lifting Profundo de Cuello", slug: "deep-neck-lift" },
-      { name: "Lifting de Labio", slug: "lip-lift" },
-      { name: "Lifting Facial de Revisión", slug: "revision-facelift" },
-      { name: "Injerto de Grasa", slug: "fat-grafting" },
+      { name: "Lifting Facial de Plano Profundo", slug: "deep-plane-facelift", hidden: true },
+      { name: "Lifting Profundo de Cuello", slug: "deep-neck-lift", hidden: true },
+      { name: "Lifting de Labio", slug: "lip-lift", hidden: true },
+      { name: "Lifting Facial de Revisión", slug: "revision-facelift", hidden: true },
     ],
   },
   {
@@ -125,7 +126,7 @@ export const serviceCategories: ServiceCategory[] = [
     procedures: [
       { name: "Fotofacial IPL", slug: "ipl" },
       { name: "Rellenos", slug: "fillers" },
-      { name: "Biosimilares", slug: "biosimilars" },
+      { name: "Biosimilares", slug: "biosimilars", hidden: true },
       { name: "Neurotoxinas", slug: "neurotoxins" },
       { name: "Microagujas", slug: "microneedling" },
       { name: "Estética Regenerativa", slug: "regenerative-aesthetics" },

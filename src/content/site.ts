@@ -59,6 +59,7 @@ export const nav = [
   { label: "Services", href: "/services" },
   { label: "Gallery", href: "/gallery" },
   { label: "Blog", href: "/blog" },
+  { label: "Pricing", href: "/pricing" },
   { label: "Contact", href: "/contact" },
   // "Specials" is intentionally omitted while there are no active offers.
   // Re-add { label: "Specials", href: "/specials" } when a promotion is live.
@@ -70,7 +71,7 @@ export const nav = [
  * `href` override to link elsewhere (e.g. Ziplyft -> its standalone landing page);
  * href entries do not generate a /services/[slug] page.
  */
-export type Procedure = { name: string; slug: string; href?: string };
+export type Procedure = { name: string; slug: string; href?: string; hidden?: boolean };
 export type ServiceCategory = {
   id: string;
   title: string;
@@ -86,9 +87,10 @@ export const serviceCategories: ServiceCategory[] = [
     blurb:
       "Refined oculofacial surgery to brighten tired eyes, restore the eyelid, and open the field of vision.",
     procedures: [
-      { name: "Upper Blepharoplasty", slug: "upper-blepharoplasty" },
+      // Upper + lower blepharoplasty are folded into the /blepharoplasty consult
+      // page (old /services/*-blepharoplasty URLs 301 there, see next.config).
+      { name: "Blepharoplasty", slug: "blepharoplasty", href: "/blepharoplasty" },
       { name: "Ptosis Repair", slug: "eyelid-ptosis" },
-      { name: "Lower Blepharoplasty", slug: "lower-blepharoplasty" },
       { name: "Ziplyft", slug: "ziplyft", href: "/services/ziplyft" },
       { name: "Eyelid Retraction Repair", slug: "eyelid-retraction-repair" },
       { name: "Canthoplasty / Canthopexy", slug: "canthoplasty-canthopexy" },
@@ -112,6 +114,8 @@ export const serviceCategories: ServiceCategory[] = [
         href: "https://www.ncophth.com/",
       },
       { name: "Dry Eye Treatment", slug: "dry-eye" },
+      // Moved from the (now retired) Face group; Dr. Jindal treats it as an eye procedure.
+      { name: "Fat Grafting", slug: "fat-grafting" },
     ],
   },
   {
@@ -120,11 +124,12 @@ export const serviceCategories: ServiceCategory[] = [
     blurb:
       "Natural, long-lasting facial rejuvenation, from deep plane facelift to neck, lip, and fat grafting.",
     procedures: [
-      { name: "Deep Plane Facelift", slug: "deep-plane-facelift" },
-      { name: "Deep Neck Lift", slug: "deep-neck-lift" },
-      { name: "Lip Lift", slug: "lip-lift" },
-      { name: "Revision Facelift", slug: "revision-facelift" },
-      { name: "Fat Grafting", slug: "fat-grafting" },
+      // Face category retired: these four are hidden (off nav/index/sitemap,
+      // noindex) but still resolve. Fat Grafting moved to the Eye group.
+      { name: "Deep Plane Facelift", slug: "deep-plane-facelift", hidden: true },
+      { name: "Deep Neck Lift", slug: "deep-neck-lift", hidden: true },
+      { name: "Lip Lift", slug: "lip-lift", hidden: true },
+      { name: "Revision Facelift", slug: "revision-facelift", hidden: true },
     ],
   },
   {
@@ -153,7 +158,7 @@ export const serviceCategories: ServiceCategory[] = [
     procedures: [
       { name: "IPL Photofacial", slug: "ipl" },
       { name: "Fillers", slug: "fillers" },
-      { name: "Biosimilars", slug: "biosimilars" },
+      { name: "Biosimilars", slug: "biosimilars", hidden: true },
       { name: "Neurotoxins", slug: "neurotoxins" },
       { name: "Microneedling", slug: "microneedling" },
       { name: "Regenerative Aesthetics", slug: "regenerative-aesthetics" },
@@ -162,6 +167,17 @@ export const serviceCategories: ServiceCategory[] = [
     ],
   },
 ];
+
+/**
+ * Categories for display (nav, services index, footer): drops hidden procedures
+ * and any category left with no visible procedures. Hidden pages still resolve
+ * and are still generated; they are just not surfaced or indexed.
+ */
+export function getVisibleCategories(cats: ServiceCategory[]): ServiceCategory[] {
+  return cats
+    .map((c) => ({ ...c, procedures: c.procedures.filter((p) => !p.hidden) }))
+    .filter((c) => c.procedures.length > 0);
+}
 
 /** Homepage philosophy / about teaser copy (from About Us + Home). */
 export const philosophy = {

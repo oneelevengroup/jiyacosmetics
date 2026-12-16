@@ -1,9 +1,11 @@
 import Link from "next/link";
 import { getSite, getUI, localePath, type Locale } from "@/content/i18n";
+import { getVisibleCategories } from "@/content/site";
 import Logo from "./Logo";
 
 export default function Footer({ locale = "en" }: { locale?: Locale }) {
-  const { business, nav, serviceCategories } = getSite(locale);
+  const { business, nav } = getSite(locale);
+  const serviceCategories = getVisibleCategories(getSite(locale).serviceCategories);
   const ui = getUI(locale);
   const { address } = business;
   return (
