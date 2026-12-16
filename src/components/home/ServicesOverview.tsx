@@ -5,6 +5,7 @@ import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import Reveal from "@/components/Reveal";
 import { getSite, getUI, localePath, type Locale } from "@/content/i18n";
+import { getVisibleCategories } from "@/content/site";
 
 /**
  * Procedure index as an elegant accordion, uppercase tracked labels, hairline
@@ -12,7 +13,7 @@ import { getSite, getUI, localePath, type Locale } from "@/content/i18n";
  * echoes the service list on the inspiration site.
  */
 export default function ServicesOverview({ locale = "en" }: { locale?: Locale }) {
-  const { serviceCategories } = getSite(locale);
+  const serviceCategories = getVisibleCategories(getSite(locale).serviceCategories);
   const ui = getUI(locale);
   const [openId, setOpenId] = useState<string | null>(serviceCategories[0]?.id ?? null);
 
