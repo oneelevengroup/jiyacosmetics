@@ -146,7 +146,7 @@ export const serviceCategories: ServiceCategory[] = [
       { name: "NeoGraft", slug: "neograft" },
       { name: "Scalp Micropigmentation", slug: "scalp-micropigmentation" },
       { name: "PRP Hair Therapy", slug: "prp-hair-therapy" },
-      { name: "Stem Cell Hair Therapy", slug: "nanofat-stem-cell" },
+      { name: "Nanofat Hair Therapy", slug: "nanofat-hair-therapy" },
       { name: "Exosome Hair Therapy", slug: "exosome-hair-therapy" },
     ],
   },
@@ -317,7 +317,7 @@ export const highlights = [
   },
   {
     title: "Regenerative Medicine",
-    body: "A leader in PRP, stem cells, and nanofat, preferring regenerative techniques and reserving surgery for when it delivers the ideal result.",
+    body: "A leader in PRP and nanofat, preferring regenerative techniques and reserving surgery for when it delivers the ideal result.",
   },
   {
     title: "Holistic Healing",

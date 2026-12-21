@@ -73,7 +73,7 @@ const en: PricingContent = {
             "$3,000, typically done in conjunction with laser resurfacing, fat grafting or other procedures",
         },
         { item: "Nanofat Under Eyes", price: "$5,000" },
-        { item: "Botox / Neuromodulator Injection", price: "$15 per unit with MD, $12 per unit with PA" },
+        { item: "Neuromodulator Injection (Wrinkle Relaxer)", price: "$15 per unit with MD, $12 per unit with PA" },
         { item: "Filler", price: "$800 to $1,200 per syringe" },
         { item: "PRX Facial", price: "$300" },
         { item: "UltraClear Light Resurfacing", price: "$800 per session, $2,000 for three" },
@@ -84,7 +84,7 @@ const en: PricingContent = {
       heading: "Eye Wellness",
       rows: [
         { item: "IPL for Dry Eye (includes gland expression)", price: "$1,600, includes up to four treatments" },
-        { item: "Amniotic Membrane / Stem Cell for Dry Eye", price: "$2,000" },
+        { item: "Amniotic Membrane for Dry Eye", price: "$2,000" },
         { item: "Punctal Plugs", price: "$500" },
       ],
     },
@@ -144,7 +144,7 @@ const es: PricingContent = {
       rows: [
         { item: "Trasplante Capilar FUE", price: "$7,500 a $12,500" },
         { item: "Trasplante de Cejas", price: "$6,000" },
-        { item: "Terapia Capilar con Células Madre (Nanofat)", price: "$3,000" },
+        { item: "Restauración Capilar Regenerativa con Nanofat", price: "$3,000" },
         { item: "Terapia Capilar con Exosomas", price: "$1,500" },
       ],
     },
@@ -160,7 +160,7 @@ const es: PricingContent = {
         },
         { item: "Nanofat para el Contorno de Ojos", price: "$5,000" },
         {
-          item: "Bótox / Neuromodulador",
+          item: "Neuromodulador (Relajante de Arrugas)",
           price: "$15 por unidad con médico, $12 por unidad con asistente médico (PA)",
         },
         { item: "Rellenos", price: "$800 a $1,200 por jeringa" },
@@ -173,7 +173,7 @@ const es: PricingContent = {
       heading: "Bienestar Ocular",
       rows: [
         { item: "IPL para Ojo Seco (incluye expresión de glándulas)", price: "$1,600, incluye hasta 4 tratamientos" },
-        { item: "Membrana Amniótica / Células Madre para Ojo Seco", price: "$2,000" },
+        { item: "Membrana Amniótica para Ojo Seco", price: "$2,000" },
         { item: "Tapones Lagrimales", price: "$500" },
       ],
     },

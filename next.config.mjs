@@ -34,6 +34,12 @@ const nextConfig = {
         destination: "/blepharoplasty",
         statusCode: 301,
       },
+      // Renamed to keep "stem cell" wording off ad destinations (Google Ads policy).
+      {
+        source: "/services/nanofat-stem-cell",
+        destination: "/services/nanofat-hair-therapy",
+        statusCode: 301,
+      },
     ];
   },
 };

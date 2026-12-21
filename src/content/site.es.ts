@@ -114,7 +114,7 @@ export const serviceCategories: ServiceCategory[] = [
       { name: "NeoGraft", slug: "neograft" },
       { name: "Micropigmentación del Cuero Cabelludo", slug: "scalp-micropigmentation" },
       { name: "Terapia Capilar con PRP", slug: "prp-hair-therapy" },
-      { name: "Terapia Capilar con Células Madre", slug: "nanofat-stem-cell" },
+      { name: "Terapia Capilar con Nanofat", slug: "nanofat-hair-therapy" },
       { name: "Terapia Capilar con Exosomas", slug: "exosome-hair-therapy" },
     ],
   },
@@ -271,7 +271,7 @@ export const highlights = [
   },
   {
     title: "Medicina Regenerativa",
-    body: "Un líder en PRP, células madre y nanofat, que prefiere las técnicas regenerativas y reserva la cirugía para cuando brinda el resultado ideal.",
+    body: "Un líder en PRP y nanofat, que prefiere las técnicas regenerativas y reserva la cirugía para cuando brinda el resultado ideal.",
   },
   {
     title: "Sanación Holística",
