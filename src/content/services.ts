@@ -402,11 +402,11 @@ export const procedureContent: Record<string, ProcedureContent> = {
       "For men and women",
     ],
   },
-  "nanofat-stem-cell": {
+  "nanofat-hair-therapy": {
     summary:
-      "Regenerative nanofat and stem-cell therapy that revitalizes thinning hair and the scalp.",
+      "Regenerative nanofat therapy that revitalizes thinning hair and the scalp.",
     body: [
-      "Nanofat stem cell restoration harnesses the regenerative cells in your own fat to revitalize follicles and improve scalp health, a non-surgical approach to thinning hair.",
+      "Nanofat hair restoration uses your own processed fat to revitalize follicles and improve scalp health, a non-surgical approach to thinning hair.",
       "It reflects Dr. Jindal's leadership in regenerative medicine.",
     ],
     benefits: [
