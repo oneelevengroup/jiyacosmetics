@@ -498,7 +498,550 @@ export const posts: BlogPost[] = [
         "x": "Call (919) 929-6006."
       }
     ]
-  }
+  },
+    {
+      "slug": "heavy-upper-lids-is-it-your-eyelids-or-your-brows",
+      "title": "Heavy Upper Lids: Is It Your Eyelids or Your Brows?",
+      "description": "Heavy, tired-looking upper lids can come from extra eyelid skin, a lower brow, or both. Here's how JIYA figures out which one is really causing it.",
+      "date": "2026-12-24",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A lot of patients come in asking for upper eyelid surgery. Sometimes that's exactly what they need. Sometimes the real issue sits a little higher, in the brow."
+        },
+        {
+          "t": "h2",
+          "x": "Two different causes, one similar look"
+        },
+        {
+          "t": "p",
+          "x": "As we age, the skin of the upper eyelid stretches and can fold over the lash line. That's what upper blepharoplasty treats. But brows also drop over time, and a lower brow pushes skin down onto the eyelid. In the mirror, both look like heavy lids."
+        },
+        {
+          "t": "h2",
+          "x": "Why the difference matters"
+        },
+        {
+          "t": "p",
+          "x": "If the brow is the main cause and only eyelid skin is removed, the result can look tight or unnatural, and the heavy look can come back. If the eyelid is the main cause, a brow lift adds surgery you don't need."
+        },
+        {
+          "t": "h2",
+          "x": "How we check"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Where your brow sits at rest compared to the bony brow ridge",
+            "How much extra skin there is with your brow in its natural position",
+            "Whether you're raising your brows all day to see better (a common sign)",
+            "Your eyelid crease, lash line and how your eyelids open and close"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Because Dr. Jindal is an ophthalmologist, the exam also looks at the eye itself, so the plan protects how your eyes work, not just how they look."
+        },
+        {
+          "t": "h2",
+          "x": "The honest answer"
+        },
+        {
+          "t": "p",
+          "x": "Some patients need eyelid surgery, some need a brow procedure, some need both and some need neither yet. You'll hear which one fits you and why."
+        },
+        {
+          "t": "p",
+          "x": "Call (919) 929-6006 to book a consultation at JIYA."
+        }
+      ]
+    },
+    {
+      "slug": "under-eye-bags-vs-dark-circles-what-surgery-can-and-cant-change",
+      "title": "Under-Eye Bags vs. Dark Circles: What Surgery Can and Can't Change",
+      "description": "Under-eye bags and dark circles are different problems. Here's what lower eyelid surgery can improve, and what it won't.",
+      "date": "2026-12-25",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "\"I look tired all the time\" is one of the most common things we hear. Usually the patient is pointing at the area under the eyes. But that area can look tired for very different reasons."
+        },
+        {
+          "t": "h2",
+          "x": "Under-eye bags"
+        },
+        {
+          "t": "p",
+          "x": "Bags are usually fat that has pushed forward under the lower eyelid as the tissues holding it in place weaken. This is what lower blepharoplasty is designed to treat. The fat can be removed or repositioned to smooth the transition from the lid to the cheek."
+        },
+        {
+          "t": "h2",
+          "x": "Dark circles"
+        },
+        {
+          "t": "p",
+          "x": "Dark circles can come from skin color, thin skin that shows the blood vessels underneath, or shadows cast by a hollow or a bag. Surgery can help when the darkness is mostly shadow. It won't change pigment in the skin."
+        },
+        {
+          "t": "h2",
+          "x": "Hollows"
+        },
+        {
+          "t": "p",
+          "x": "Some people have the opposite problem: volume loss that creates a sunken look. Removing tissue would make that worse. These patients may do better with a non-surgical approach."
+        },
+        {
+          "t": "h2",
+          "x": "What to expect at your consult"
+        },
+        {
+          "t": "p",
+          "x": "We look at your lower lids in different lighting and angles, check eyelid tone and support, and talk about what's actually causing the tired look. Then you get a plan that matches the cause, even if that means less surgery or none at all."
+        },
+        {
+          "t": "p",
+          "x": "Call (919) 929-6006 to book a consultation at JIYA."
+        }
+      ]
+    },
+    {
+      "slug": "eyelid-surgery-for-men",
+      "title": "Eyelid Surgery for Men",
+      "description": "More men are getting eyelid surgery to look less tired. Here's what's different about planning blepharoplasty for men at JIYA.",
+      "date": "2026-12-26",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Men make up a growing share of eyelid surgery patients. Most of them say the same thing: they don't want to look \"done.\" They just want to stop looking tired or angry when they're not."
+        },
+        {
+          "t": "h2",
+          "x": "Why men consider it"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Heavy upper lids that make them look worn out",
+            "Under-eye bags that don't go away with sleep",
+            "Excess eyelid skin that starts to get in the way of their vision"
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "Planning is different"
+        },
+        {
+          "t": "p",
+          "x": "Male eyelids and brows have a different shape. Men usually have a lower, flatter brow and a less defined upper eyelid crease. Surgery that ignores that can look feminizing or overdone."
+        },
+        {
+          "t": "p",
+          "x": "The goal is to keep your eyes looking like yours. That usually means removing less, keeping a natural crease and keeping the brow where it belongs."
+        },
+        {
+          "t": "h2",
+          "x": "Recovery and work"
+        },
+        {
+          "t": "p",
+          "x": "Most patients plan for about a week of visible swelling and bruising before they feel comfortable in public. Many go back to desk work sooner. Heavy lifting and hard workouts wait a little longer. We'll give you a timeline based on your procedure."
+        },
+        {
+          "t": "h2",
+          "x": "Start with a conversation"
+        },
+        {
+          "t": "p",
+          "x": "A consult at JIYA is one-on-one with your surgeon. You'll hear what will help, what won't and what your recovery will actually look like."
+        },
+        {
+          "t": "p",
+          "x": "Call (919) 929-6006 to book."
+        }
+      ]
+    },
+    {
+      "slug": "getting-ready-for-eyelid-surgery-your-two-week-checklist",
+      "title": "Getting Ready for Eyelid Surgery: Your Two-Week Checklist",
+      "description": "A simple checklist for the two weeks before eyelid surgery at JIYA, so your surgery day and recovery go smoothly.",
+      "date": "2026-12-27",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A smooth recovery starts before surgery day. Here's what we ask patients to think about in the two weeks leading up to eyelid surgery. Your surgical team will give you instructions specific to you, and those always come first."
+        },
+        {
+          "t": "h2",
+          "x": "Two weeks out"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Review all of your medications and supplements with our team, including anything that can increase bleeding",
+            "Stop smoking or vaping, since it slows healing",
+            "Plan your time off work and social calendar around the first week of swelling"
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "One week out"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Line up a ride home on surgery day",
+            "Stock up on clean washcloths or gel packs for cold compresses",
+            "Pick up any prescriptions ahead of time",
+            "Set up a comfortable spot to rest with your head elevated"
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "The day before"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Follow any eating and drinking instructions you were given",
+            "Skip eye makeup, lotions and contact lenses",
+            "Lay out loose clothes that button or zip so nothing goes over your head"
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "Questions are part of the plan"
+        },
+        {
+          "t": "p",
+          "x": "If anything is unclear, call us. We'd much rather answer a question before surgery than have you guessing during recovery."
+        },
+        {
+          "t": "p",
+          "x": "JIYA: (919) 929-6006."
+        }
+      ]
+    },
+    {
+      "slug": "awake-or-asleep-anesthesia-for-eyelid-surgery",
+      "title": "Awake or Asleep? Anesthesia for Eyelid Surgery",
+      "description": "Many eyelid procedures at JIYA can be done under local anesthesia. Here's how anesthesia options work for upper and lower blepharoplasty.",
+      "date": "2026-12-28",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "One of the first questions patients ask about eyelid surgery is whether they'll be awake. The answer depends on the procedure and on you."
+        },
+        {
+          "t": "h2",
+          "x": "Upper eyelid surgery"
+        },
+        {
+          "t": "p",
+          "x": "Upper blepharoplasty is typically performed under local anesthesia. The area is numbed so you don't feel pain, and many patients are surprised by how comfortable it is. Being awake also lets you go home quickly, without the grogginess of deeper sedation."
+        },
+        {
+          "t": "h2",
+          "x": "Lower eyelid surgery"
+        },
+        {
+          "t": "p",
+          "x": "Lower blepharoplasty is often more involved, and some patients do better with IV sedation (sometimes called twilight). You're relaxed and comfortable, but it's lighter than full general anesthesia."
+        },
+        {
+          "t": "h2",
+          "x": "What decides it"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Which procedure you're having and how extensive it is",
+            "Your health history and medications",
+            "Your comfort level and anxiety about being awake"
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "Surgery in our own suites"
+        },
+        {
+          "t": "p",
+          "x": "Procedures at JIYA are done in our in-office surgical suites, not a hospital. That means a smaller, calmer setting and a team you've already met."
+        },
+        {
+          "t": "p",
+          "x": "We'll walk through anesthesia options at your consultation so there are no surprises. Call (919) 929-6006 to book."
+        }
+      ]
+    },
+    {
+      "slug": "swelling-bruising-and-asymmetry-whats-normal-while-you-heal",
+      "title": "Swelling, Bruising and Asymmetry: What's Normal While You Heal",
+      "description": "Healing after eyelid surgery isn't a straight line. Here's what's normal in the weeks after blepharoplasty and when to call JIYA.",
+      "date": "2026-12-29",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The first few weeks after eyelid surgery can test your patience. Healing isn't a straight line, and it's normal for your eyes to look different from day to day."
+        },
+        {
+          "t": "h2",
+          "x": "Swelling"
+        },
+        {
+          "t": "p",
+          "x": "Swelling usually peaks in the first few days and then comes down steadily. Most of it is gone within a couple of weeks, but small amounts can linger for a few months, especially in the morning."
+        },
+        {
+          "t": "h2",
+          "x": "Bruising"
+        },
+        {
+          "t": "p",
+          "x": "Bruising often shifts color from purple to green to yellow as it fades. It can travel down onto the cheeks. That's gravity, not a problem."
+        },
+        {
+          "t": "h2",
+          "x": "One side looks different"
+        },
+        {
+          "t": "p",
+          "x": "It's very common for one eye to swell more than the other early on. Everyone's two sides heal at slightly different speeds. We judge results once the swelling has settled, not in the first weeks."
+        },
+        {
+          "t": "h2",
+          "x": "When to call us right away"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Sudden or severe pain",
+            "Changes in your vision",
+            "Swelling that rapidly gets worse on one side",
+            "Fever or signs of infection"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Your follow-up visits are there to check your healing and answer questions. If something worries you between visits, call. That's what we're here for."
+        },
+        {
+          "t": "p",
+          "x": "JIYA: (919) 929-6006."
+        }
+      ]
+    },
+    {
+      "slug": "coming-from-out-of-town-for-eyelid-surgery",
+      "title": "Coming From Out of Town for Eyelid Surgery",
+      "description": "Patients fly in to JIYA in Raleigh for eyelid surgery. Here's how to plan travel, timing and follow-up when you're coming from out of town.",
+      "date": "2026-12-30",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Some of our eyelid surgery patients don't live in the Triangle. They travel because they want a surgeon who understands the eye itself. If that's you, here's how to plan."
+        },
+        {
+          "t": "h2",
+          "x": "Getting here"
+        },
+        {
+          "t": "p",
+          "x": "JIYA is in Brier Creek, less than 15 minutes from Raleigh-Durham International Airport. RDU has nonstop flights to dozens of cities, so getting here is often easier than people expect."
+        },
+        {
+          "t": "h2",
+          "x": "Start with a virtual consult"
+        },
+        {
+          "t": "p",
+          "x": "A virtual consultation lets you meet your surgeon, share photos and get a plan before you book any travel."
+        },
+        {
+          "t": "h2",
+          "x": "How long to stay"
+        },
+        {
+          "t": "p",
+          "x": "Most out-of-town patients plan to stay nearby for several days after surgery so they can rest and make their first follow-up visit. We'll tell you exactly how long based on your procedure."
+        },
+        {
+          "t": "h2",
+          "x": "Flying home"
+        },
+        {
+          "t": "p",
+          "x": "Ask us before you book your return flight. We'll give you guidance on timing, plus what to pack for the trip home and how to handle follow-up once you're back."
+        },
+        {
+          "t": "h2",
+          "x": "Bring a companion"
+        },
+        {
+          "t": "p",
+          "x": "You'll need someone to get you from surgery back to where you're staying, and having help for the first day or two makes recovery much easier."
+        },
+        {
+          "t": "p",
+          "x": "Call (919) 929-6006 to schedule a virtual or in-person consultation."
+        }
+      ]
+    },
+    {
+      "slug": "not-ready-for-surgery-non-surgical-ways-to-refresh-tired-eyes",
+      "title": "Not Ready for Surgery? Non-Surgical Ways to Refresh Tired Eyes",
+      "description": "Not everyone is ready for eyelid surgery. Here are non-surgical options at JIYA that can help skin around the eyes look fresher.",
+      "date": "2026-12-31",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Not everyone who comes to JIYA needs surgery, and not everyone wants it yet. For some patients, the right first step is a non-surgical treatment."
+        },
+        {
+          "t": "h2",
+          "x": "What non-surgical treatments can do"
+        },
+        {
+          "t": "p",
+          "x": "They can improve skin texture, tone and brightness, and help skin look healthier and more rested. They don't remove excess eyelid skin or under-eye bags. If that's the main concern, surgery is usually the more honest answer."
+        },
+        {
+          "t": "h2",
+          "x": "Options at JIYA"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "PRX facial: a no-needle treatment for skin texture and glow with little to no downtime",
+            "Medical-grade skincare matched to your skin",
+            "Other non-surgical treatments from our aesthetics menu, chosen at your consult"
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "Who it's a good fit for"
+        },
+        {
+          "t": "p",
+          "x": "Non-surgical care often works well for people in their 30s and 40s who are starting to notice changes, and for surgical patients who want to keep their skin in good shape after healing."
+        },
+        {
+          "t": "h2",
+          "x": "Start with an honest assessment"
+        },
+        {
+          "t": "p",
+          "x": "Because our team includes eyelid surgeons, we can tell you whether a non-surgical treatment will actually get you where you want to go, or whether you'd be spending money on something that can't."
+        },
+        {
+          "t": "p",
+          "x": "Call (919) 929-6006 to book."
+        }
+      ]
+    },
+    {
+      "slug": "how-your-eyelids-brows-and-face-work-together",
+      "title": "How Your Eyelids, Brows and Face Work Together",
+      "description": "Eyelids don't age alone. Here's why JIYA looks at your brows and face when planning eyelid surgery.",
+      "date": "2027-01-01",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "When you look in the mirror, you might zero in on one thing, like heavy lids or under-eye bags. But your eyes sit in the middle of your face, and the areas around them change too."
+        },
+        {
+          "t": "h2",
+          "x": "The brow"
+        },
+        {
+          "t": "p",
+          "x": "A lower brow can crowd the upper eyelid. Treating only the eyelid when the brow is the main issue can lead to a result that doesn't look natural."
+        },
+        {
+          "t": "h2",
+          "x": "The cheek"
+        },
+        {
+          "t": "p",
+          "x": "As the cheek loses volume and moves down, the junction between the lower eyelid and cheek becomes more visible. That can make under-eye bags look worse than they are."
+        },
+        {
+          "t": "h2",
+          "x": "Why we look at the whole picture"
+        },
+        {
+          "t": "p",
+          "x": "Dr. Jindal's fellowship training covers the eyelids, the brows and the face. That training is why your consult looks beyond the one spot you came in about. It doesn't mean you'll be told you need everything. Often it means the opposite: finding the one change that makes the biggest difference."
+        },
+        {
+          "t": "h2",
+          "x": "A plan that fits you"
+        },
+        {
+          "t": "p",
+          "x": "Some patients only need eyelid surgery. Some get more from combining procedures. Some are best served by waiting. The goal is to look like yourself, rested."
+        },
+        {
+          "t": "p",
+          "x": "Call (919) 929-6006 to book a consultation at JIYA."
+        }
+      ]
+    },
+    {
+      "slug": "what-natural-looking-eyelid-surgery-actually-means",
+      "title": "What Natural-Looking Eyelid Surgery Actually Means",
+      "description": "Everyone wants eyelid surgery that looks natural. Here's what that means in practice and how JIYA plans for it.",
+      "date": "2027-01-02",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Almost every patient says it at their consult: \"I want it to look natural.\" Here's what that looks like in practice."
+        },
+        {
+          "t": "h2",
+          "x": "You still look like you"
+        },
+        {
+          "t": "p",
+          "x": "Your friends should notice you look rested, not that you had surgery. The shape of your eyes, your eyelid crease and your expressions stay yours."
+        },
+        {
+          "t": "h2",
+          "x": "Taking out the right amount"
+        },
+        {
+          "t": "p",
+          "x": "Removing too much skin or fat is one of the main reasons eyelid surgery looks overdone or hollow. A careful plan removes what's needed and leaves the rest."
+        },
+        {
+          "t": "h2",
+          "x": "Respecting your anatomy"
+        },
+        {
+          "t": "p",
+          "x": "Everyone's eyes are a little uneven, and everyone's crease sits in a slightly different place. Natural results work with that, rather than forcing every face into the same shape."
+        },
+        {
+          "t": "h2",
+          "x": "Protecting how your eyes work"
+        },
+        {
+          "t": "p",
+          "x": "Eyelids protect the eye and keep it moist. As an ophthalmologist, Dr. Jindal plans surgery with eye comfort and function in mind, so your eyes feel good, not just look good."
+        },
+        {
+          "t": "h2",
+          "x": "See real results"
+        },
+        {
+          "t": "p",
+          "x": "At your consultation, ask to see before and after photos of patients with eyes like yours. They'll tell you more than any description can."
+        },
+        {
+          "t": "p",
+          "x": "Call (919) 929-6006 to book."
+        }
+      ]
+    }
 ];
 
 /** Publish moment for a post: 6:00am Eastern on its date. */
