@@ -22,6 +22,9 @@ function Stars({ className = "" }: { className?: string }) {
 export default function Testimonials({ locale = "en" }: { locale?: Locale }) {
   const { testimonials } = getSite(locale);
   const ui = getUI(locale);
+  // Three across. When the last row would hold only two, those two split it
+  // evenly so the grid never shows an empty cell.
+  const pairStart = testimonials.length % 3 === 2 ? testimonials.length - 2 : testimonials.length;
   return (
     <section className="bg-noir-deep py-24 lg:py-32">
       <div className="container-site">
@@ -37,9 +40,14 @@ export default function Testimonials({ locale = "en" }: { locale?: Locale }) {
           </div>
         </Reveal>
 
-        <div className="mt-14 grid gap-px overflow-hidden border border-cream/15 bg-cream/15 md:grid-cols-3">
+        <div className="mt-14 grid gap-px overflow-hidden border border-cream/15 bg-cream/15 md:grid-cols-6">
           {testimonials.map((t, i) => (
-            <Reveal as="div" key={i} delay={i * 0.08}>
+            <Reveal
+              as="div"
+              key={i}
+              delay={i * 0.08}
+              className={i >= pairStart ? "md:col-span-3" : "md:col-span-2"}
+            >
               <figure className="flex h-full flex-col bg-noir-deep p-8 lg:p-10">
                 <Stars className="mb-5" />
                 <span aria-hidden className="font-display text-5xl leading-none text-gold/40">

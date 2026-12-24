@@ -6,9 +6,8 @@ import { getSite, getUI, localePath, type Locale } from "@/content/i18n";
 import type { ImageKey } from "@/lib/images";
 
 /**
- * Homepage "Our Team", Dr. Jindal, Dr. Prabakaran, and Katie Gambino, PA-C
- * side by side, each with a "Meet" link (to their full bio on About) and a
- * Book CTA.
+ * Homepage "Our Team", Dr. Jindal and Dr. Prabakaran side by side, each with a
+ * "Meet" link (to their full bio on About) and a Book CTA.
  */
 export default function SurgeonsIntro({ locale = "en" }: { locale?: Locale }) {
   const { surgeons } = getSite(locale);
@@ -27,7 +26,7 @@ export default function SurgeonsIntro({ locale = "en" }: { locale?: Locale }) {
           </Reveal>
         </div>
 
-        <div className="mt-16 grid gap-10 sm:grid-cols-2 lg:grid-cols-3 lg:gap-12">
+        <div className="mx-auto mt-16 grid max-w-4xl gap-10 sm:grid-cols-2 lg:gap-12">
           {surgeons.map((s, i) => (
             <Reveal as="div" key={s.name} delay={i * 0.1}>
               <div className="flex h-full flex-col">

@@ -8,7 +8,7 @@
  * HIDDEN FIELDS passed on every popup/embed so leads stay attributable once
  * everything funnels into one form. These fields must also exist inside the
  * Typeform itself or Typeform drops them silently.
- *   provider   jindal | prabakaran | gambino | (absent)
+ *   provider   jindal | prabakaran | (absent)
  *   source     the page path the click came from
  *   utm_source, utm_medium, utm_campaign, gclid  (read from URL, persisted per session)
  */

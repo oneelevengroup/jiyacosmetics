@@ -234,17 +234,6 @@ export const surgeons = [
     provider: "prabakaran",
     bookLabel: "Book with Dr. Prabakaran",
   },
-  {
-    name: "Katie Gambino, PA-C",
-    role: "Physician Associate",
-    blurb:
-      "Dr. Jindal's physician associate, beside surgical patients at every stage and focused on natural, conservative facial rejuvenation on the non-surgical side.",
-    imageKey: "provider.katie",
-    meetHref: "/about#katie-gambino",
-    meetLabel: "Katie",
-    provider: "gambino",
-    bookLabel: "Book with Katie",
-  },
 ];
 
 /** Dr. Samantha Prabakaran bio (second surgeon). */
@@ -258,20 +247,6 @@ export const drPrabakaran = {
     "Dr. Prabakaran trained in the same surgical program as JIYA founder Dr. Sumeet Jindal and continues to refine her craft alongside him, delivering the same refined, natural results JIYA is known for.",
   ],
   cta: { label: "Book with Dr. Prabakaran", href: "/contact" },
-};
-
-/** Katie Gambino, PA-C bio (physician associate, surgical + non-surgical). */
-export const katiePA = {
-  provider: "gambino",
-  eyebrow: "Physician Associate",
-  name: "Katie Gambino, PA-C",
-  bio: [
-    "Katie Gambino believes good aesthetic care starts with an honest answer to one question: what will actually get you the result you want, a syringe, a laser, or a surgeon? Because she works both sides of the practice, she has no reason to steer you toward either.",
-    "As Dr. Sumeet Jindal's physician associate, Katie is with surgical patients at every stage: the first consultation, the preoperative workup, the operating room, and each follow-up visit. The person who helps plan your surgery is the same one beside you when it happens.",
-    "On the non-surgical side, she focuses on facial rejuvenation with neuromodulators, dermal fillers, biostimulators, PRP and PRF, microneedling, and energy-based skin treatments. Her injections are precise and conservative, grounded in advanced training in surgical-level facial anatomy. The goal is a face that looks rested, balanced, and unmistakably yours. Katie established one of the practice's most active injectable patient bases during her time at her prior med spa, driven primarily by word-of-mouth referrals and repeat clientele.",
-    "During your initial consultation with Katie, expect a thorough, attentive, and deliberate discussion. Schedule your consultation with Katie to determine the ideal treatment plan for your needs.",
-  ],
-  cta: { label: "Book with Katie", href: "/contact" },
 };
 
 /** Dr. Jindal bio + credentials (from jiyacosmetic.com). */
@@ -347,7 +322,7 @@ export const credibility = [
 /**
  * Real, verbatim patient reviews from the practice's Google profile
  * (lightly trimmed for length, meaning preserved). Weighted toward
- * blepharoplasty per positioning, and covering Dr. Prabakaran and Katie, PA-C.
+ * blepharoplasty per positioning, and covering Dr. Prabakaran.
  */
 export const testimonials = [
   {
@@ -367,12 +342,6 @@ export const testimonials = [
       "His consultation was thorough and informative, and he never tried to up-sell me on any procedures. He is very conservative and his work is wonderful, a true perfectionist. If I could give 10 stars, I would.",
     name: "Sue B.",
     detail: "Double Board-Certified · Google",
-  },
-  {
-    quote:
-      "Katie, PA did my lip filler. She made me feel so comfortable and listened to exactly what I wanted, gentle, knowledgeable, and careful to keep everything looking natural. I came out with exactly what I hoped for.",
-    name: "Shannon L.",
-    detail: "Lip Filler with Katie, PA-C · Google",
   },
   {
     quote:

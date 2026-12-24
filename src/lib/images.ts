@@ -98,15 +98,6 @@ export const images = {
     note: "Dr. Prabakaran headshot, transparent cutout, floats on the dark section (matches Dr. Jindal).",
   },
 
-  "provider.katie": {
-    key: "provider.katie",
-    src: "/images/providers/katie-gambino.png",
-    alt: "Portrait of Katie Gambino, PA-C",
-    target: "/images/providers/katie-gambino.png",
-    placeholder: false,
-    note: "Katie Gambino PA-C headshot (1254x1254, studio background), framed portrait in the About team section.",
-  },
-
   "brand.nco": {
     key: "brand.nco",
     src: "/images/brand/nco-logo.png",

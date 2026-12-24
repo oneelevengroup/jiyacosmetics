@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 const locale = "es" as const;
 
 export default function AboutEs() {
-  const { about, drPrabakaran, katiePA } = getSite(locale);
+  const { about, drPrabakaran } = getSite(locale);
   const ui = getUI(locale);
   return (
     <>
@@ -91,7 +91,6 @@ export default function AboutEs() {
 
       <MeetDoctor locale={locale} />
       <ProviderBio provider={drPrabakaran} imageKey="provider.prabakaran" reverse bg="bg-noir" id="dr-prabakaran" />
-      <ProviderBio provider={katiePA} imageKey="provider.katie" bg="bg-noir-deep" id="katie-gambino" />
 
       <Highlights locale={locale} />
 

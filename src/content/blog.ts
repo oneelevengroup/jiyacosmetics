@@ -462,20 +462,12 @@ export const posts: BlogPost[] = [
   {
     "slug": "natural-non-surgical-results-at-jiya",
     "title": "Natural Results on the Non-Surgical Side of JIYA",
-    "description": "JIYA's non-surgical team, led by Katie Gambino, PA-C, focuses on natural, conservative results. Here's how that works.",
+    "description": "JIYA's non-surgical team focuses on natural, conservative results. Here's how that works.",
     "date": "2026-12-21",
     "blocks": [
       {
         "t": "p",
         "x": "Not everyone who walks into JIYA needs surgery. A lot of them don't. That's why JIYA has a full non-surgical side."
-      },
-      {
-        "t": "h2",
-        "x": "Meet Katie Gambino, PA-C"
-      },
-      {
-        "t": "p",
-        "x": "Katie is Dr. Jindal's physician associate. She works beside surgical patients at every stage and leads natural, conservative facial rejuvenation on the non-surgical side."
       },
       {
         "t": "h2",

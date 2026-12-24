@@ -191,17 +191,6 @@ export const surgeons = [
     provider: "prabakaran",
     bookLabel: "Reserva con Dr. Prabakaran",
   },
-  {
-    name: "Katie Gambino, PA-C",
-    role: "Asociada Médica",
-    blurb:
-      "Asociada médica del Dr. Jindal, junto a los pacientes quirúrgicos en cada etapa y enfocada en un rejuvenecimiento facial natural y conservador en el lado no quirúrgico.",
-    imageKey: "provider.katie",
-    meetHref: "/about#katie-gambino",
-    meetLabel: "Katie",
-    provider: "gambino",
-    bookLabel: "Reserva con Katie",
-  },
 ];
 
 /** Dr. Samantha Prabakaran bio (second surgeon). */
@@ -215,20 +204,6 @@ export const drPrabakaran = {
     "La Dra. Prabakaran se formó en el mismo programa quirúrgico que el fundador de JIYA, el Dr. Sumeet Jindal, y continúa perfeccionando su arte junto a él, ofreciendo los mismos resultados refinados y naturales por los que JIYA es reconocida.",
   ],
   cta: { label: "Reserva con Dr. Prabakaran", href: "/contact" },
-};
-
-/** Katie Gambino, PA-C bio (physician associate, surgical + non-surgical). */
-export const katiePA = {
-  provider: "gambino",
-  eyebrow: "Asociada Médica",
-  name: "Katie Gambino, PA-C",
-  bio: [
-    "Katie Gambino cree que una buena atención estética comienza con una respuesta honesta a una pregunta: ¿qué te dará realmente el resultado que deseas, una jeringa, un láser o un cirujano? Como trabaja en ambos lados de la consulta, no tiene motivo para inclinarte hacia ninguno.",
-    "Como asociada médica del Dr. Sumeet Jindal, Katie acompaña a los pacientes quirúrgicos en cada etapa: la primera consulta, la evaluación preoperatoria, el quirófano y cada visita de seguimiento. La persona que ayuda a planificar tu cirugía es la misma que está a tu lado cuando ocurre.",
-    "En el lado no quirúrgico, se enfoca en el rejuvenecimiento facial con neuromoduladores, rellenos dérmicos, bioestimuladores, PRP y PRF, microagujas y tratamientos de piel basados en energía. Sus inyecciones son precisas y conservadoras, fundamentadas en una formación avanzada en anatomía facial a nivel quirúrgico. El objetivo es un rostro que luzca descansado, equilibrado e inconfundiblemente tuyo. Katie estableció una de las bases de pacientes de inyectables más activas de la consulta durante su tiempo en su med spa anterior, impulsada principalmente por recomendaciones de boca en boca y clientela recurrente.",
-    "Durante tu consulta inicial con Katie, espera una conversación minuciosa, atenta y cuidadosa. Agenda tu consulta con Katie para determinar el plan de tratamiento ideal para tus necesidades.",
-  ],
-  cta: { label: "Reserva con Katie", href: "/contact" },
 };
 
 /** Dr. Jindal bio + credentials. */
@@ -319,12 +294,6 @@ export const testimonials = [
       "Su consulta fue minuciosa e informativa, y nunca intentó venderme procedimientos de más. Es muy conservador y su trabajo es maravilloso, un verdadero perfeccionista. Si pudiera darle 10 estrellas, lo haría.",
     name: "Sue B.",
     detail: "Doble Certificación de Junta · Google",
-  },
-  {
-    quote:
-      "Katie, PA me hizo el relleno de labios. Me hizo sentir muy cómoda y escuchó exactamente lo que quería, gentil, conocedora y cuidadosa para que todo se viera natural. Salí con exactamente lo que esperaba.",
-    name: "Shannon L.",
-    detail: "Relleno de Labios con Katie, PA-C · Google",
   },
   {
     quote:
