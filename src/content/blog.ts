@@ -1033,7 +1033,533 @@ export const posts: BlogPost[] = [
           "x": "Call (919) 929-6006 to book."
         }
       ]
-    }
+    },
+ {
+  "slug": "ptosis-repair-or-upper-blepharoplasty",
+  "title": "Ptosis Repair or Upper Blepharoplasty?",
+  "description": "Some heavy upper lids come from a weak eyelid muscle, not just extra skin. Here's how ptosis repair and blepharoplasty work together at JIYA.",
+  "date": "2027-01-03",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "Some patients come in asking for upper eyelid surgery and find out that extra skin is only part of the story. The eyelid itself is sitting low. That's called ptosis, and removing skin won't correct it."
+   },
+   {
+    "t": "h2",
+    "x": "Two different problems"
+   },
+   {
+    "t": "p",
+    "x": "Upper blepharoplasty removes extra skin that folds over the eyelid. Ptosis repair tightens the small muscle that lifts the lid. Some patients need one, some need the other and some need both."
+   },
+   {
+    "t": "h2",
+    "x": "How we check"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Where the edge of your lid sits compared to your pupil",
+     "How well the muscle lifts the lid",
+     "Whether one side is lower than the other"
+    ]
+   },
+   {
+    "t": "h2",
+    "x": "Treating both together"
+   },
+   {
+    "t": "p",
+    "x": "When a patient has both, ptosis repair and blepharoplasty can often be done in the same surgery, with one recovery. Because Dr. Jindal is an ophthalmologist, the plan also looks at how your eyes close and how they feel, not just how they look."
+   },
+   {
+    "t": "h2",
+    "x": "When it isn't cosmetic"
+   },
+   {
+    "t": "p",
+    "x": "A lid that droops suddenly should be checked right away, especially with double vision, a severe headache or one pupil larger than the other. That's a reason to go to the emergency room, not to book a consult."
+   },
+   {
+    "t": "p",
+    "x": "Call (919) 929-6006 to book a consultation at JIYA."
+   }
+  ]
+ },
+ {
+  "slug": "under-eye-fat-why-we-dont-always-remove-it",
+  "title": "Under-Eye Fat: Why We Don't Always Remove It",
+  "description": "Lower eyelid surgery isn't only about taking fat out. Here's how JIYA decides whether to remove, reposition or add volume under the eyes.",
+  "date": "2027-01-04",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "Most people assume lower eyelid surgery means taking fat out. Sometimes it does. But removing too much is one of the reasons an under-eye area can end up looking hollow."
+   },
+   {
+    "t": "h2",
+    "x": "Removing fat"
+   },
+   {
+    "t": "p",
+    "x": "When there's extra fat pushing forward under the lid, a conservative amount can be removed. The goal is a smooth lower lid, not an empty one."
+   },
+   {
+    "t": "h2",
+    "x": "Repositioning fat"
+   },
+   {
+    "t": "p",
+    "x": "Some patients have a bag with a hollow right below it. In those cases, the fat can often be moved into the hollow instead of removed. That smooths the transition from the lid to the cheek."
+   },
+   {
+    "t": "h2",
+    "x": "Adding volume"
+   },
+   {
+    "t": "p",
+    "x": "Other patients don't have much of a bag. They've lost volume. Fat grafting uses a small amount of your own fat to restore it, and it can be combined with lower eyelid surgery. Not all of the grafted fat survives, so we talk about what to expect ahead of time."
+   },
+   {
+    "t": "h2",
+    "x": "How we decide"
+   },
+   {
+    "t": "p",
+    "x": "We look at your lower lids from different angles, check how well they're supported and talk about what bothers you. Then you get a plan that matches the cause."
+   },
+   {
+    "t": "p",
+    "x": "Call (919) 929-6006 to book a consultation at JIYA."
+   }
+  ]
+ },
+ {
+  "slug": "where-are-the-scars-after-eyelid-surgery",
+  "title": "Where Are the Scars After Eyelid Surgery?",
+  "description": "Eyelid surgery does leave scars, but they're placed where they're hard to see. Here's where the incisions go and how they heal.",
+  "date": "2027-01-05",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "It's one of the first things patients ask, and it's a fair question. Eyelid surgery does leave scars, but they're placed where they're hard to see."
+   },
+   {
+    "t": "h2",
+    "x": "Upper eyelids"
+   },
+   {
+    "t": "p",
+    "x": "The incision usually sits in the natural crease of the upper lid. When your eyes are open, the crease hides it."
+   },
+   {
+    "t": "h2",
+    "x": "Lower eyelids"
+   },
+   {
+    "t": "p",
+    "x": "When the main issue is fat, the incision can often be made inside the lower lid, which leaves no visible scar on the skin. When skin needs to be tightened or removed, the incision usually sits just below the lash line."
+   },
+   {
+    "t": "h2",
+    "x": "How they heal"
+   },
+   {
+    "t": "p",
+    "x": "Expect the incision line to look pink at first. It usually fades over several months. Eyelid skin is thin and tends to heal well, but everyone heals a little differently."
+   },
+   {
+    "t": "h2",
+    "x": "How you can help"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Follow your care instructions, especially in the first two weeks",
+     "Protect the area from the sun",
+     "Don't smoke, since it slows healing",
+     "Tell us before surgery if you've ever had a raised or thick scar"
+    ]
+   },
+   {
+    "t": "p",
+    "x": "At your consultation, ask to see before and after photos so you can look at the incision area for yourself."
+   },
+   {
+    "t": "p",
+    "x": "Call (919) 929-6006 to book."
+   }
+  ]
+ },
+ {
+  "slug": "what-is-ziplyft",
+  "title": "What Is Ziplyft?",
+  "description": "Ziplyft removes extra upper eyelid skin in the office, without a scalpel or stitches. Here's how it works and who it's a good fit for.",
+  "date": "2027-01-06",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "Ziplyft is an in-office treatment for extra upper eyelid skin. It's a different option from traditional upper eyelid surgery, and it works well for a specific kind of patient."
+   },
+   {
+    "t": "h2",
+    "x": "How it works"
+   },
+   {
+    "t": "p",
+    "x": "Your surgeon marks the skin to be removed. The device compresses that skin, then a guarded blade removes it. The incision is closed with a skin adhesive instead of stitches."
+   },
+   {
+    "t": "h2",
+    "x": "What to expect"
+   },
+   {
+    "t": "p",
+    "x": "Ziplyft is done under local anesthesia and takes about 10 minutes per eye. Because of the compression, bruising and swelling are usually lighter than with traditional surgery. Most patients return to normal activities within a week."
+   },
+   {
+    "t": "h2",
+    "x": "Who it's a good fit for"
+   },
+   {
+    "t": "p",
+    "x": "It's designed for people whose main concern is extra upper eyelid skin. It isn't the right choice for everyone. A low eyelid from a weak muscle, a heavy brow or under-eye bags all need a different approach."
+   },
+   {
+    "t": "h2",
+    "x": "Finding out which one fits"
+   },
+   {
+    "t": "p",
+    "x": "At your consult, we'll look at what's actually causing the heaviness. If Ziplyft makes sense, we'll tell you. If traditional surgery would give you a better result, you'll hear that too."
+   },
+   {
+    "t": "p",
+    "x": "Call (919) 929-6006 to ask about Ziplyft at JIYA."
+   }
+  ]
+ },
+ {
+  "slug": "what-to-know-about-an-endoscopic-brow-lift",
+  "title": "What to Know About an Endoscopic Brow Lift",
+  "description": "A low brow can make your eyes look heavy or tired. Here's how an endoscopic brow lift works and when JIYA recommends one.",
+  "date": "2027-01-07",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "When people think of a brow lift, they usually think of the forehead. For many of our patients, it's really about the eyes."
+   },
+   {
+    "t": "h2",
+    "x": "What endoscopic means"
+   },
+   {
+    "t": "p",
+    "x": "Instead of one long incision, the surgeon works through a few small ones hidden in the hairline, using a tiny camera. The brow is lifted and set in a more natural position."
+   },
+   {
+    "t": "h2",
+    "x": "Who it's a good fit for"
+   },
+   {
+    "t": "p",
+    "x": "A brow lift can help when a low brow is pushing skin down onto the upper eyelid. Some patients only need the brow treated. Others have extra eyelid skin too and do better with both."
+   },
+   {
+    "t": "h2",
+    "x": "Keeping it natural"
+   },
+   {
+    "t": "p",
+    "x": "A brow that's lifted too high looks surprised. The goal is to put it back where it used to be. Men and women usually have different brow shapes, and the plan should respect that."
+   },
+   {
+    "t": "h2",
+    "x": "Recovery"
+   },
+   {
+    "t": "p",
+    "x": "Expect swelling, some tightness and possibly some numbness near the hairline while you heal. We'll go over your timeline and anesthesia options at your consult."
+   },
+   {
+    "t": "p",
+    "x": "If you're not sure whether it's your brows or your eyelids, that's exactly what a consultation is for."
+   },
+   {
+    "t": "p",
+    "x": "Call (919) 929-6006 to book a consultation at JIYA."
+   }
+  ]
+ },
+ {
+  "slug": "what-laser-resurfacing-can-do-around-the-eyes",
+  "title": "What Laser Resurfacing Can Do Around the Eyes",
+  "description": "Laser resurfacing treats the skin itself, not bags or heavy lids. Here's what it can improve around the eyes and what recovery is like.",
+  "date": "2027-01-08",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "Eyelid surgery can remove skin, move fat or lift a lid. It doesn't change the quality of the skin itself. That's where laser resurfacing can help."
+   },
+   {
+    "t": "h2",
+    "x": "What it can improve"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Fine lines and crepey skin under the eyes",
+     "Uneven texture",
+     "Some sun damage"
+    ]
+   },
+   {
+    "t": "h2",
+    "x": "What it can't do"
+   },
+   {
+    "t": "p",
+    "x": "Laser won't remove under-eye bags or lift a heavy upper lid. If that's your main concern, surgery is usually the more honest answer."
+   },
+   {
+    "t": "h2",
+    "x": "Why it's often combined with surgery"
+   },
+   {
+    "t": "p",
+    "x": "Many lower eyelid patients have two things going on: a bag and wrinkled skin. Surgery treats the first and laser treats the second. Doing them together can mean one recovery instead of two."
+   },
+   {
+    "t": "h2",
+    "x": "What recovery looks like"
+   },
+   {
+    "t": "p",
+    "x": "Your skin will usually be red and may peel, a lot like a sunburn. How long that lasts depends on how deep the treatment goes. Sun protection is a must while you heal."
+   },
+   {
+    "t": "p",
+    "x": "Laser isn't right for every skin type. Darker skin has a higher chance of color changes, so tell us about your skin history, any cold sores and any acne medication you've taken."
+   },
+   {
+    "t": "p",
+    "x": "Call (919) 929-6006 to book a consultation at JIYA."
+   }
+  ]
+ },
+ {
+  "slug": "festoons-vs-under-eye-bags-whats-the-difference",
+  "title": "Festoons vs. Under-Eye Bags: What's the Difference?",
+  "description": "Puffiness that sits on the upper cheek may be a festoon, not an eye bag. Here's the difference and why it changes the treatment.",
+  "date": "2027-01-09",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "Some patients come in about under-eye bags, and when we look closely, the puffiness isn't on the eyelid. It's on the upper cheek. That's called a festoon, and it needs a different plan."
+   },
+   {
+    "t": "h2",
+    "x": "Under-eye bags"
+   },
+   {
+    "t": "p",
+    "x": "Bags are usually fat pushing forward in the lower eyelid. They sit above the bony rim under your eye."
+   },
+   {
+    "t": "h2",
+    "x": "Festoons"
+   },
+   {
+    "t": "p",
+    "x": "Festoons are areas of swollen or loose tissue that sit lower, where the eyelid meets the cheek. They often change from day to day, and many patients notice they're worse in the morning."
+   },
+   {
+    "t": "h2",
+    "x": "Why the difference matters"
+   },
+   {
+    "t": "p",
+    "x": "Standard lower eyelid surgery treats bags. It doesn't reliably treat festoons. If you have both, it's important to know that before surgery so you know what to expect afterward."
+   },
+   {
+    "t": "h2",
+    "x": "How they're treated"
+   },
+   {
+    "t": "p",
+    "x": "Festoons are one of the harder problems to treat around the eyes. Options can include laser resurfacing or a more extended surgical approach, and some patients need more than one treatment. The realistic goal is improvement, not perfection."
+   },
+   {
+    "t": "p",
+    "x": "Bring a few photos taken at different times of day to your consult. They help us see what's really going on."
+   },
+   {
+    "t": "p",
+    "x": "Call (919) 929-6006 to book a consultation at JIYA."
+   }
+  ]
+ },
+ {
+  "slug": "is-there-a-right-age-for-eyelid-surgery",
+  "title": "Is There a Right Age for Eyelid Surgery?",
+  "description": "There's no perfect age for eyelid surgery. Here's what tends to bother patients at each stage and how JIYA thinks about timing.",
+  "date": "2027-01-10",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "\"Am I too young for this?\" and \"Did I wait too long?\" are both questions we hear often. There's no perfect age. What matters is what's going on with your eyelids and how healthy your eyes are."
+   },
+   {
+    "t": "h2",
+    "x": "In your 30s and 40s"
+   },
+   {
+    "t": "p",
+    "x": "Under-eye bags at this age often run in the family. Upper lids may start to fold over in your 40s. Some patients are ready for surgery, and others do well with non-surgical treatments for a while."
+   },
+   {
+    "t": "h2",
+    "x": "In your 50s"
+   },
+   {
+    "t": "p",
+    "x": "Extra skin, bags and a lower brow often show up together. This is a good time to look at the whole eye area and find the one change that would make the biggest difference."
+   },
+   {
+    "t": "h2",
+    "x": "In your 60s and beyond"
+   },
+   {
+    "t": "p",
+    "x": "Heavy lids can start to block your side vision. Healthy patients in their 70s and older have eyelid surgery too. We look closely at dry eye, medications and your overall health first."
+   },
+   {
+    "t": "h2",
+    "x": "At any age"
+   },
+   {
+    "t": "p",
+    "x": "Good candidates are in good health, have realistic expectations and are doing it for themselves. If you don't need surgery yet, we'll tell you."
+   },
+   {
+    "t": "p",
+    "x": "Call (919) 929-6006 to book a consultation at JIYA."
+   }
+  ]
+ },
+ {
+  "slug": "how-long-does-eyelid-surgery-last",
+  "title": "How Long Does Eyelid Surgery Last?",
+  "description": "Eyelid surgery results are long lasting, but your eyes keep aging. Here's what to expect over the years after blepharoplasty.",
+  "date": "2027-01-11",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "Before any procedure, it makes sense to ask how long the result will last. With eyelid surgery, the answer is usually years. But it doesn't stop the aging process."
+   },
+   {
+    "t": "h2",
+    "x": "Upper eyelids"
+   },
+   {
+    "t": "p",
+    "x": "The skin that's removed doesn't grow back, but the remaining skin keeps aging and your brows can drop over time. Many patients enjoy their result for a decade or longer. Some eventually want a touch-up and some never do."
+   },
+   {
+    "t": "h2",
+    "x": "Lower eyelids"
+   },
+   {
+    "t": "p",
+    "x": "When fat is removed or repositioned, bags often don't come back in a noticeable way. Your skin and the volume around your eyes will still change with age."
+   },
+   {
+    "t": "h2",
+    "x": "What helps your result last"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Wear sunglasses and sunscreen",
+     "Don't smoke",
+     "Avoid rubbing your eyes",
+     "Keep up with good skincare"
+    ]
+   },
+   {
+    "t": "h2",
+    "x": "Should you wait?"
+   },
+   {
+    "t": "p",
+    "x": "Some patients ask if they should hold off so they only have surgery once. We don't recommend picking a date that way. The right time is when it bothers you enough to do something about it and your eyes are healthy enough for surgery."
+   },
+   {
+    "t": "p",
+    "x": "Call (919) 929-6006 to book a consultation at JIYA."
+   }
+  ]
+ },
+ {
+  "slug": "contacts-glasses-and-makeup-after-eyelid-surgery",
+  "title": "Contacts, Glasses and Makeup After Eyelid Surgery",
+  "description": "When can you wear contacts, glasses and makeup after eyelid surgery? Here's what to expect in the first weeks after blepharoplasty.",
+  "date": "2027-01-12",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "Once surgery is scheduled, the everyday questions start. Here's what most patients can expect. Your surgeon's instructions always come first."
+   },
+   {
+    "t": "h2",
+    "x": "Glasses"
+   },
+   {
+    "t": "p",
+    "x": "You can usually wear glasses right away, as long as they don't press on your incisions. Make sure your prescription is current before surgery, since you'll be relying on them."
+   },
+   {
+    "t": "h2",
+    "x": "Contacts"
+   },
+   {
+    "t": "p",
+    "x": "Plan to skip contacts for at least the first week or two. Putting them in pulls on your eyelids, and your eyes may feel drier than normal while you heal."
+   },
+   {
+    "t": "h2",
+    "x": "Eye makeup"
+   },
+   {
+    "t": "p",
+    "x": "Most patients wait about two weeks, until the incisions have closed and any stitches are out. When you're cleared to start again:"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Use new mascara and eyeliner, since old products can carry bacteria",
+     "Take makeup off gently, without tugging",
+     "Stop if anything stings or turns red"
+    ]
+   },
+   {
+    "t": "h2",
+    "x": "Lash extensions"
+   },
+   {
+    "t": "p",
+    "x": "Have them removed before surgery, and wait until you're fully healed and cleared by us before getting them again."
+   },
+   {
+    "t": "p",
+    "x": "If you have a wedding, a trip or another event coming up, tell us the date at your consult. We'll help you plan around it."
+   },
+   {
+    "t": "p",
+    "x": "JIYA: (919) 929-6006."
+   }
+  ]
+ }
 ];
 
 /** Publish moment for a post: 6:00am Eastern on its date. */
