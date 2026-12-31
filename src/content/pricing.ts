@@ -73,7 +73,7 @@ const en: PricingContent = {
             "$3,000, typically done in conjunction with laser resurfacing, fat grafting or other procedures",
         },
         { item: "Nanofat Under Eyes", price: "$5,000" },
-        { item: "Neuromodulator Injection (Wrinkle Relaxer)", price: "$15 per unit with MD, $12 per unit with PA" },
+        { item: "Neuromodulator Injection (Wrinkle Relaxer)", price: "$15 per unit" },
         { item: "Filler", price: "$800 to $1,200 per syringe" },
         { item: "PRX Facial", price: "$300" },
         { item: "UltraClear Light Resurfacing", price: "$800 per session, $2,000 for three" },
@@ -96,7 +96,7 @@ const en: PricingContent = {
       rows: [
         { item: "Upper Blepharoplasty, with or without ptosis repair", price: "$4,000, local anesthesia" },
         {
-          item: "Lower Blepharoplasty, with fat grafting and laser resurfacing of the lower lids",
+          item: "Lower Blepharoplasty, with laser resurfacing of the lower lids",
           price: "$6,000, includes twilight anesthesia fees",
         },
         { item: "Brow Lift", price: "$6,000, includes twilight anesthesia fees" },
@@ -161,7 +161,7 @@ const es: PricingContent = {
         { item: "Nanofat para el Contorno de Ojos", price: "$5,000" },
         {
           item: "Neuromodulador (Relajante de Arrugas)",
-          price: "$15 por unidad con médico, $12 por unidad con asistente médico (PA)",
+          price: "$15 por unidad",
         },
         { item: "Rellenos", price: "$800 a $1,200 por jeringa" },
         { item: "Facial PRX", price: "$300" },
@@ -185,7 +185,7 @@ const es: PricingContent = {
       rows: [
         { item: "Blefaroplastia Superior, con o sin corrección de ptosis", price: "$4,000, anestesia local" },
         {
-          item: "Blefaroplastia Inferior, con injerto de grasa y rejuvenecimiento con láser de párpados inferiores",
+          item: "Blefaroplastia Inferior, con rejuvenecimiento con láser de párpados inferiores",
           price: "$6,000, incluye honorarios de sedación",
         },
         { item: "Lifting de Cejas", price: "$6,000, incluye honorarios de sedación" },
